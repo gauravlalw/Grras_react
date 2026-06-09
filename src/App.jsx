@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import Student from './components/student'
+import Login from './components/login'
 
 function App() {
 
@@ -72,10 +73,9 @@ function App() {
        <h1>hello world</h1>
       <h1>hello world</h1>
        */}
-         // use map to call student component and pass students array
 
 
-
+{/* 
       {students.map((student) => (
         <Student
           key={student.id}
@@ -84,7 +84,9 @@ function App() {
         />
       ))}
 
-      <h1 style={{ color: 'blue' }}>hello world</h1>
+      <h1 style={{ color: 'blue' }}>hello world</h1> */}
+
+      <Login />
     </>
     // <div>
     // <h1>hello world</h1>
